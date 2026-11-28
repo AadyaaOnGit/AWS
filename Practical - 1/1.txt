@@ -1,0 +1,147 @@
+
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+
+\begin{document}
+
+\title{\textbf{Practical No. 1}\\[0.5cm]
+       Cybersecurity: Protecting the Digital World}
+
+\author{Aadyaa Anand \\
+        PRN: 26070521356 \\
+        Section: B}
+
+\date{}
+
+\maketitle
+
+
+\section{Introduction to Cybersecurity}
+
+The rapid growth of the internet and digital technology has
+transformed the way people live and work. While technology offers
+many benefits, it also creates opportunities for cybercriminals
+to misuse digital systems. Cybersecurity refers to the methods
+and technologies used to protect digital devices, networks, and
+information from cyber threats.
+
+\textbf{The main objective of cybersecurity} is to ensure that
+information remains confidential, accurate, and accessible to
+authorized users. It has become an important part of personal,
+educational, governmental, and business activities.
+
+\section{More About Cybersecurity}
+
+\subsection{Types of Cybersecurity}
+
+Cybersecurity consists of several specialized areas that protect
+different parts of a digital environment.
+
+\textbf{Network Security:} Network security protects computer
+networks from unauthorized access, misuse, and cyberattacks.
+Firewalls and network monitoring systems help maintain secure
+communication between connected devices.
+
+\textbf{Application Security:} Application security focuses on
+protecting software and applications from vulnerabilities.
+Developers use secure coding practices and regular testing to
+identify and correct weaknesses before attackers can exploit them.
+
+\textbf{Information Security:} Information security protects
+digital and physical information from unauthorized access,
+modification, or disclosure. It ensures that sensitive data
+remains confidential and accurate.
+
+\textbf{Cloud Security:} Cloud security protects data, applications,
+and services stored on cloud platforms. Access controls, encryption,
+and secure configurations are important for protecting cloud-based
+resources.
+
+\subsection{Importance of Cybersecurity}
+
+Cybersecurity plays a significant role in protecting sensitive
+information, preventing financial losses, and maintaining the
+reliability of digital services. It helps individuals safeguard
+their personal data and enables organizations to operate securely.
+
+\textit{Strong cybersecurity practices} also build trust between
+users and digital platforms. Without proper protection, personal
+information, business records, and confidential communications
+may be exposed to unauthorized individuals.
+
+\subsection{Major Cybersecurity Threats}
+
+There are several types of cyber threats that can affect
+individuals and organizations.
+
+\textbf{Malware:} Malicious software designed to damage systems,
+steal information, or disrupt normal operations.
+
+\textbf{Phishing:} A technique in which attackers use deceptive
+emails, messages, or websites to trick users into revealing
+sensitive information.
+
+\textbf{Ransomware:} A type of malware that prevents access to
+files or systems until a ransom is demanded.
+
+\textbf{Password Attacks:} Attempts to discover or obtain
+passwords to gain unauthorized access to accounts and systems.
+
+\subsection{Preventive Measures}
+
+Cyber threats can be reduced by following safe digital practices.
+Some important preventive measures are:
+
+\begin{itemize}
+    \item Use strong and unique passwords for different accounts.
+    \item Enable two-factor authentication whenever possible.
+    \item Keep operating systems and applications updated.
+    \item Avoid suspicious links and unknown attachments.
+    \item Use trusted security software and maintain backups.
+    \item Never share confidential information with unverified sources.
+\end{itemize}
+
+\subsection{Role of Cybersecurity in the Future}
+
+As technologies such as artificial intelligence, cloud computing,
+and the Internet of Things continue to develop, cybersecurity
+will become even more important. Organizations will need better
+security systems, while individuals will need greater awareness
+of online risks.
+
+\textit{Cybersecurity is a shared responsibility} that requires
+technical solutions, responsible behaviour, and continuous
+learning.
+
+
+\subsection{Challenges in Cybersecurity}
+
+Despite improvements in security technologies, cybersecurity
+continues to face several challenges. Cybercriminals constantly
+develop new methods to bypass existing security systems.
+Consequently, organizations must regularly update their
+protection mechanisms.
+
+\textbf{Human Error:} Weak passwords, careless sharing of
+information, and clicking suspicious links can expose systems
+to attacks.
+
+\textbf{Rapid Technological Change:} New technologies introduce
+new vulnerabilities that require continuous monitoring and
+security improvements.
+
+\textbf{Privacy Concerns:} Organizations must protect user data
+while ensuring that information is collected and used responsibly.
+
+Addressing these challenges requires technical expertise,
+employee awareness, effective security policies, and continuous
+research. Cooperation between individuals, organizations, and
+governments can contribute to a more secure digital environment.
+
+
+\section*{Conclusion}
+
+Thus we have successfully created the basic structured documents with sections, subsections and text formatting.
+
+\end{document}

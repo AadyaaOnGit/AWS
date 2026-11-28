@@ -1,0 +1,183 @@
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{parskip}
+
+\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+
+\begin{document}
+\begin{center}
+    \Large\textbf{Practical No. 4}\\[0.3cm]
+    \LARGE\textbf{Mathematical Equations}\\[0.4cm]
+
+    \normalsize
+    Aadyaa Anand\\
+    PRN: 26070521356\\
+    Section: B
+\end{center}
+
+\vspace{0.5cm}
+
+\section{Introduction}
+
+Mathematics is an essential tool for understanding science,
+engineering, and computer science. Mathematical equations
+describe physical laws, geometric relationships, and
+numerical problems. LaTeX provides a convenient way to
+write mathematical expressions clearly and professionally.
+
+\section{Einstein's Equation}
+
+Einstein's famous mass-energy equivalence equation describes
+the relationship between mass and energy. It is expressed as
+
+\[
+E = mc^2
+\]
+
+Here, \(E\) represents energy, \(m\) represents mass, and
+\(c\) represents the speed of light in vacuum. The equation
+shows that mass can be expressed as an equivalent amount
+of energy.
+
+\section{Pythagorean Theorem}
+
+The Pythagorean theorem applies to right-angled triangles.
+It states that the square of the hypotenuse equals the sum
+of the squares of the other two sides.
+
+\[
+a^2+b^2=c^2
+\]
+
+For example, if the two perpendicular sides are 3 cm and
+4 cm, the hypotenuse is
+
+\[
+c=\sqrt{3^2+4^2}=\sqrt{25}=5\text{ cm}
+\]
+
+\section{Inline Mathematical Expressions}
+
+LaTeX allows mathematical expressions to appear within
+ordinary text. For example, the equation-
+\(x^2+y^2=z^2\)
+represents a common mathematical relationship. The expression-
+\(\frac{a+b}{2}\)
+represents the average of two numbers,
+while
+\(x_1,x_2,\ldots,x_n\) 
+denotes a sequence of values.
+
+Greek letters such as \(\alpha,\beta,\theta,\lambda\)
+are frequently used in mathematics and engineering.
+Subscripts and superscripts can be written as \(a_1\)
+and \(x^3\), respectively.
+
+\section{Square Roots and Other Roots}
+
+Roots are used to determine values that produce a given
+number when raised to a particular power. A square root
+is written as
+
+\[
+\sqrt{x}
+\]
+
+A cube root is expressed as
+
+\[
+\sqrt[3]{x}
+\]
+
+More generally, the \(n\)-th root of a number is written as
+
+\[
+\sqrt[n]{x}=x^{1/n}
+\]
+
+For example, \(\sqrt{49}=7\), while
+\(\sqrt[3]{27}=3\). These expressions are useful in
+algebra, geometry, and scientific calculations.
+
+\section{Integrals}
+
+Integration is an important concept in calculus. It is
+used to calculate areas, accumulated quantities, and
+many physical quantities.
+
+An indefinite integral is written as
+
+\[
+\int x^2\,dx=\frac{x^3}{3}+C
+\]
+
+where \(C\) is the constant of integration.
+
+A definite integral has specified limits:
+
+\[
+\int_0^2 x\,dx
+=\left[\frac{x^2}{2}\right]_0^2
+=2
+\]
+
+This result represents the area under the graph of
+\(y=x\) between \(x=0\) and \(x=2\).
+
+\section{Quadratic Equations}
+
+A quadratic equation is a polynomial equation of degree
+two. Its general form is
+
+\[
+ax^2+bx+c=0,\qquad a\ne 0
+\]
+
+The solutions can be found using the quadratic formula:
+
+\[
+x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}
+\]
+
+For example, consider the equation
+
+\[
+x^2-5x+6=0
+\]
+
+Factoring gives
+
+\[
+(x-2)(x-3)=0
+\]
+
+Therefore, the solutions are \(x=2\) and \(x=3\).
+
+\section{A Complex Mathematical Expression}
+
+LaTeX can combine fractions, summations, integrals,
+roots, and Greek symbols in a single expression.
+For example,
+
+\[
+F(x)=
+\frac{\displaystyle\sum_{k=1}^{n} k^2}
+{\sqrt{1+x^2}}
++\int_0^x e^{-t^2}\,dt
+\]
+
+This expression combines a summation, a square root,
+a fraction, an exponential function, and a definite
+integral. Such notation is useful in advanced mathematics,
+physics, and engineering.
+
+\section*{Conclusion}
+Thus we have successfully created a document containing different types of mathematical figures, expressions and equations.
+
+\end{document}

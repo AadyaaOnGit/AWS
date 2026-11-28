@@ -1,0 +1,164 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{parskip}
+
+\begin{document}
+
+\begin{center}
+    \LARGE\textbf{Practical No. 2}\\[0.5cm]
+    {\LARGE \textbf{Artificial Intelligence: A Boon or a Bane to Society}}\\[1cm]
+    {\large Aadyaa Anand}\\[0.2cm]
+    PRN: 26070521356\\
+    Section: B
+\end{center}
+
+\vspace{0.5cm}
+
+\section{Introduction}
+
+\onehalfspacing
+
+Artificial Intelligence refers to the ability of computer systems
+to perform tasks that normally require human intelligence.
+These tasks include recognizing speech, understanding language,
+analysing information, identifying patterns, and generating
+solutions to complex problems.
+
+In recent years, AI has become a part of everyday life.
+Virtual assistants, recommendation systems, navigation
+applications, chatbots, and smart devices use AI to improve
+convenience and efficiency.
+
+\textbf{The central question is whether AI is a boon or a bane
+to society.} The answer depends on how the technology is
+developed, regulated, and used by individuals and organizations.
+
+\section{Artificial Intelligence as a Boon}
+
+\subsection{Advancements in Healthcare}
+
+AI has contributed significantly to modern healthcare.
+It can assist medical professionals in analysing medical
+images, identifying patterns in patient data, and supporting
+early detection of certain diseases. AI-powered systems can
+also help researchers study diseases and accelerate the
+development of medicines.
+
+\textit{AI supports healthcare professionals but does not
+replace the need for qualified medical judgement.} When used
+responsibly, it can improve efficiency and help healthcare
+providers make better-informed decisions.
+
+\subsection{Improvement in Education}
+
+AI has created new opportunities for personalized learning.
+Educational platforms can recommend learning materials based
+on a student's progress and areas of difficulty.
+
+For teachers, AI can help prepare learning resources and
+reduce repetitive administrative work.
+
+\subsection{Growth in Business and Industry}
+
+AI helps organizations process large amounts of information
+quickly. It is used in customer support, quality control,
+fraud detection, inventory management, and demand forecasting.
+Automation can improve productivity and reduce certain
+operational costs.
+
+\section{Artificial Intelligence as a Bane}
+
+\subsection{Unemployment and Job Displacement}
+
+One major concern associated with AI is its potential effect
+on employment. Automated systems can perform certain tasks
+previously completed by humans, especially repetitive and
+predictable tasks. This may reduce the demand for some roles
+and create difficulties for workers who need to change careers.
+
+At the same time, AI can create new employment opportunities
+in software development, data analysis, cybersecurity, and
+AI system maintenance. Therefore, education, reskilling, and
+professional training are important for adapting to changes
+in the job market.
+
+\subsection{Privacy and Security Risks}
+
+AI systems often rely on large amounts of data. If personal
+information is collected, stored, or processed carelessly,
+it may lead to privacy violations. Cybercriminals may also
+misuse AI to create convincing fraudulent messages or
+automate certain cyberattacks.
+
+\textbf{Data protection is essential} for building trust in
+AI systems. 
+
+\section{Typography Demonstration in LaTeX}
+
+LaTeX provides several commands for controlling the appearance
+and readability of a document. The following examples
+demonstrate basic typography using the topic of artificial
+intelligence.
+
+\subsection{Font Styles}
+
+Different font styles can highlight important information.
+
+\textbf{Bold text:} Artificial Intelligence can improve
+productivity and efficiency.
+
+\textit{Italic text:} Responsible use of AI is important
+for society.
+
+\underline{Underlined text:} Human oversight should remain
+important in sensitive decisions.
+
+{\sffamily This sentence uses a sans-serif font family.}
+
+{\ttfamily This sentence uses a typewriter-style font.}
+
+\subsection{Font Sizes}
+
+LaTeX allows users to adjust the size of text according to
+its purpose.
+
+{\tiny Tiny text demonstrates a very small font size.}
+
+{\small Small text is useful for secondary information.}
+
+{\normalsize Normal text is suitable for regular paragraphs.}
+
+{\large Large text can highlight important statements.}
+
+{\Large Larger text can be used for subheadings.}
+
+{\LARGE Very large text is suitable for prominent headings.}
+
+\subsection{Spacing and Alignment}
+
+Spacing improves the readability and organization of a
+document. The command \texttt{\textbackslash onehalfspacing}
+increases the distance between lines.
+
+The command \texttt{\textbackslash vspace} adds vertical
+space, while \texttt{\textbackslash hspace} adds horizontal
+space. Paragraph spacing can also be controlled using
+appropriate document settings.
+
+\begin{center}
+    \textbf{Artificial Intelligence and Society}
+\end{center}
+
+\begin{flushleft}
+AI can support innovation when used responsibly.
+\end{flushleft}
+
+\begin{flushright}
+Technology should serve humanity.
+\end{flushright}
+
+\section*{Conclusion}
+Thus we have created a simple document using Latex for basic typography: FONTS, SPACING and LAYOUTS.
+\end{document}

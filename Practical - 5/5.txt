@@ -1,0 +1,258 @@
+\documentclass[runningheads]{llncs}
+%
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}       % 
+\usepackage[varvw]{newtxmath}       % selects Times Roman as basic font
+
+
+\usepackage{graphicx}
+\begin{document}
+
+\title{Practical No. 5 \\[0.3cm] Artificial Intelligence in the Educational Field:
+Applications, Opportunities and Challenges}
+%
+\author{Aadyaa Anand\inst{1}\orcidID{} \and
+Shreya Roy\inst{2}\orcidID{} \and
+Tanishka Bhanuse\inst{3}\orcidID{}}
+
+%
+\author{Aadyaa Anand\inst{1}\orcidID{} \and
+Shreya Roy\inst{2}\orcidID{} \and
+Tanishka Bhanuse\inst{3}\orcidID{}}
+%
+\authorrunning{Aadyaa Anand}
+%
+\institute{Symbiosis International University, Nagpur, Maharashtra, India \and
+ 69115 Heidelberg, Germany \\
+\email{lncs@springer.com}\\
+\url{http://springer.com} \and
+ABC Institute, Ruprecht-Karls-University Heidelberg, Heidelberg, Germany\\
+\email{\{abc,lncs\}@uni-heidelberg.de}}
+%
+\maketitle              % typeset the header of the contribution
+
+%
+\begin{abstract}
+The rapid development of Generative Artificial Intelligence
+(GenAI) has brought significant changes to higher education.
+AI tools such as ChatGPT are increasingly being used for
+teaching, learning, assessment and academic support.
+This paper presents a summarized review of the applications
+of Generative AI in education, based on an existing systematic
+literature review. The findings highlight three major areas:
+automated feedback and assessment, learning support, and
+the development of critical skills. While AI provides
+personalized learning experiences and improves efficiency,
+concerns regarding accuracy, ethical use, academic integrity
+and overdependence remain. The paper emphasizes the
+importance of responsible AI integration and collaboration
+between teachers, students and AI systems.
+
+\end{abstract}
+
+
+
+\section* {Introduction}
+The introduction of ChatGPT in November 2022 marked
+a significant development in the use of Artificial
+Intelligence in education. Generative AI (GenAI) refers
+to systems capable of generating new content such as
+text, images, audio and video using advanced machine
+learning models.
+
+AI tools have increasingly influenced teaching and
+learning practices by providing personalized explanations,
+generating educational content and assisting students
+with academic activities. These technologies also help
+educators prepare lesson plans, worksheets and
+assessments.
+
+Earlier AI applications mainly focused on prediction,
+assessment and intelligent tutoring systems. However,
+modern Generative AI has expanded these possibilities
+by supporting creativity, critical thinking and
+independent learning.
+
+This paper summarizes the applications, benefits and
+challenges of Generative AI in higher education based
+on the systematic review conducted by Qian (2025).
+
+\section* {Analysis}
+The analysis of existing studies highlights three major
+areas in which Generative AI is being applied in higher
+education.
+
+\subsection*{Automated Feedback and Assessment}
+
+Generative AI helps automate evaluation and provide
+immediate feedback to students. It can assist in
+checking assignments, evaluating written responses
+and generating practice questions. Tools such as
+AnatomyGPT demonstrate how customized AI systems
+can support subject-specific assessment.
+
+These applications reduce the workload of educators
+and allow students to improve their performance
+through continuous feedback.
+
+\subsection*{Learning Support}
+
+AI provides students with personalized and immediate
+academic assistance. It can explain difficult concepts,
+generate examples, support programming activities
+and help students learn at their own pace.
+
+AI Learning Companion systems and ChatGPT-based
+applications demonstrate how AI can improve student
+engagement and provide cognitive and academic support.
+
+\subsection*{Development of Critical Skills}
+
+Generative AI can encourage creativity, critical thinking,
+reflective learning and learner autonomy. It also
+introduces the concept of prompt literacy, which
+involves creating effective instructions to obtain
+useful responses from AI systems.
+
+However, students must actively evaluate AI-generated
+information rather than depend entirely on automated
+answers.
+
+\section*{Results}
+
+The systematic review discussed by Qian (2025)
+initially identified 262 research articles, of which
+37 empirical studies were selected for detailed analysis.
+
+The distribution of studies across academic disciplines
+showed the following pattern:
+
+\begin{itemize}
+    \item Education: 15 studies
+    \item Writing and English Language Learning: 13 studies
+    \item Computer Science: 5 studies
+    \item Business: 2 studies
+    \item Biology: 1 study
+    \item Medicine: 1 study
+\end{itemize}
+
+The findings indicate that ChatGPT was the most
+commonly used Generative AI tool. The studies also
+highlighted the growing use of specialized AI
+applications and learning support systems.
+
+Overall, the results demonstrate that AI improves
+accessibility, learning support and assessment
+efficiency. However, its effectiveness depends on
+responsible usage, human supervision and adequate
+AI literacy.
+
+\section*{Challenges, Limitations and Future Implications }
+
+\subsection*{Challenges and Limitations}
+
+Despite its benefits, the implementation of AI in
+education involves several challenges. AI-generated
+responses may contain inaccurate information,
+misleading content or biased results. Privacy,
+copyright and academic integrity are also important
+concerns.
+
+Overdependence on AI may reduce independent
+problem-solving, creativity and critical thinking.
+Additionally, technical limitations, lack of AI literacy
+and unequal access to technology can affect its
+successful implementation.
+
+\subsection*{Future Implications}
+
+Future educational systems should focus on combining
+AI capabilities with human guidance. Multimodal AI
+tools can provide interactive explanations through
+text, images, audio and videos.
+
+The teacher-student-AI collaboration model can
+encourage responsible AI usage while maintaining
+the important role of educators in the learning process.
+
+
+\section* {Conclusion}
+Artificial Intelligence is transforming the educational
+field by introducing new methods of teaching,
+learning and assessment. Generative AI provides
+personalized support, immediate feedback and
+opportunities to develop creativity and critical thinking.
+
+However, challenges such as inaccurate information,
+ethical concerns and excessive dependence must be
+addressed. AI should be treated as a supportive
+educational tool rather than a replacement for teachers
+or independent student learning.
+The future of education lies in effective collaboration
+between teachers, students and AI systems to create
+more interactive, accessible and responsible learning
+environments.
+
+
+\begin{thebibliography}{1}
+
+\bibitem{Qian2025}
+Qian, Y.:
+Pedagogical Applications of Generative AI in Higher
+Education: A Systematic Review of the Field.
+TechTrends \textbf{69}, 1105--1120 (2025).
+\url{https://doi.org/10.1007/s11528-025-01100-1}
+\bibitem{Ogunleye2024}
+Ogunleye, B., Zakariyyah, K.I., Ajao, O., Olayinka, O., Sharma, H.:
+A Systematic Review of Generative AI for Teaching and Learning Practice.
+Education Sciences \textbf{14}(6), 636 (2024).
+\url{https://doi.org/10.3390/educsci14060636}
+
+\bibitem{Bhullar2024}
+Bhullar, P.S., Joshi, M., Chugh, R.:
+ChatGPT in Higher Education: A Synthesis of the Literature and a Future Research Agenda.
+Education and Information Technologies \textbf{29}, 21501--21522 (2024).
+\url{https://doi.org/10.1007/s10639-024-12723-x}
+
+\bibitem{Yusuf2024}
+Yusuf, A., Pervin, N., Román-González, M.:
+Generative AI and the Future of Higher Education: A Threat to Academic Integrity or Reformation? Evidence from Multicultural Perspectives.
+International Journal of Educational Technology in Higher Education \textbf{21}, 21 (2024).
+\url{https://doi.org/10.1186/s41239-024-00453-6}
+
+\bibitem{Wang2024}
+Wang, H., Dang, A., Wu, Z., Mac, S.:
+Generative AI in Higher Education: Seeing ChatGPT Through Universities' Policies, Resources, and Guidelines.
+Computers and Education: Artificial Intelligence \textbf{7}, 100326 (2024).
+\url{https://doi.org/10.1016/j.caeai.2024.100326}
+
+\bibitem{Bittle2025}
+Bittle, K., El-Gayar, O.:
+Generative AI and Academic Integrity in Higher Education: A Systematic Review and Research Agenda.
+Information \textbf{16}(4), 296 (2025).
+\url{https://doi.org/10.3390/info16040296}
+
+\bibitem{Kofinas2025}
+Kofinas, A.K., Tsay, C.H.H., Pike, D.:
+The Impact of Generative AI on Academic Integrity of Authentic Assessments Within a Higher Education Context.
+British Journal of Educational Technology (2025).
+\url{https://doi.org/10.1111/bjet.13585}
+
+\end{thebibliography}
+
+\end{document}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
